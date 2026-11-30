@@ -16,9 +16,26 @@ RHYRED.NET is a personal developer homepage built with **Go**, **Templ**, **HTMX
 ### Design Direction
 
 - Hybrid Editorial × Developer Terminal aesthetic
-- Dark editorial layout with orange accent
+- **Dark Burgundy × Editorial Minimalism** — elegant, premium, developer-centric
 - Large typography with asymmetric grid
 - Responsive across desktop, tablet, and mobile
+
+### Brand Color Palette
+
+| Token | Value | Usage |
+|-------|-------|-------|
+| `--color-bg` | `#101114` | Page background |
+| `--color-surface` | `#1B171B` | Card & surface background |
+| `--color-surface-elevated` | `#241B21` | Elevated surfaces |
+| `--color-primary` | `#702638` | Deep burgundy — primary brand |
+| `--color-accent` | `#96384E` | Accent burgundy — interactive elements |
+| `--color-accent-muted` | `#C47787` | Dusty rose — subtle text accents |
+| `--color-text-primary` | `#F4F0F1` | Primary text |
+| `--color-text-secondary` | `#A59AA0` | Secondary / muted text |
+| `--color-border` | `#30262C` | Border color |
+| `--color-status-active` | `#4ADE80` | Active project status |
+| `--color-status-research` | `#60A5FA` | Research phase status |
+| `--color-status-concept` | `#C084FC` | Concept stage status |
 
 ---
 

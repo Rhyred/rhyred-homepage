@@ -28,7 +28,7 @@
   font-family: var(--font-mono);
   font-size: var(--text-xs);
   font-weight: 500;
-  color: var(--color-accent);
+  color: var(--color-accent-muted);
   text-transform: uppercase;
   letter-spacing: 0.15em;
   margin-bottom: var(--space-md);
@@ -101,17 +101,17 @@
 }
 
 .btn--primary {
-  background-color: var(--color-accent);
-  color: var(--color-bg);
-  border-color: var(--color-accent);
+  background-color: var(--color-primary);
+  color: var(--color-text-primary);
+  border-color: var(--color-primary);
 }
 
 .btn--primary:hover {
-  background-color: var(--color-accent-hover);
-  border-color: var(--color-accent-hover);
-  color: var(--color-bg);
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+  color: var(--color-text-primary);
   transform: translateY(-1px);
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-primary);
 }
 
 .btn--outline {
@@ -122,7 +122,7 @@
 
 .btn--outline:hover {
   border-color: var(--color-accent);
-  color: var(--color-accent);
+  color: var(--color-accent-muted);
   transform: translateY(-1px);
 }
 

@@ -3,29 +3,43 @@
    ============================================ */
 
 :root {
-  /* Colors */
+  /* ---- Core Colors ---- */
   --color-bg: #101114;
-  --color-surface: #191B20;
-  --color-surface-hover: #1E2027;
-  --color-text-primary: #F4F2EE;
-  --color-text-secondary: #92949C;
-  --color-accent: #F28C45;
-  --color-accent-hover: #E07B35;
-  --color-accent-subtle: rgba(242, 140, 69, 0.1);
-  --color-border: #2A2C32;
-  --color-border-light: #222429;
+  --color-surface: #1B171B;
+  --color-surface-elevated: #241B21;
+  --color-surface-hover: #241B21;
 
-  /* Status Colors */
+  /* ---- Brand / Primary (Burgundy) ---- */
+  --color-primary: #702638;
+  --color-primary-hover: #96384E;
+  --color-primary-soft: #3A202A;
+
+  /* ---- Accent ---- */
+  --color-accent: #96384E;
+  --color-accent-hover: #702638;
+  --color-accent-muted: #C47787;
+  --color-accent-subtle: rgba(112, 38, 56, 0.12);
+
+  /* ---- Text ---- */
+  --color-text: #F4F0F1;
+  --color-text-primary: #F4F0F1;
+  --color-text-secondary: #A59AA0;
+
+  /* ---- Borders ---- */
+  --color-border: #30262C;
+  --color-border-light: #261E22;
+
+  /* ---- Status Colors (semantic — do not change) ---- */
   --color-status-active: #4ADE80;
   --color-status-research: #60A5FA;
   --color-status-concept: #C084FC;
 
-  /* Typography */
+  /* ---- Typography ---- */
   --font-heading: 'Space Grotesk', system-ui, -apple-system, sans-serif;
   --font-body: 'Inter', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono', 'Cascadia Code', 'Fira Code', monospace;
 
-  /* Font Sizes */
+  /* ---- Font Sizes ---- */
   --text-xs: 0.75rem;
   --text-sm: 0.875rem;
   --text-base: 1rem;
@@ -37,7 +51,7 @@
   --text-5xl: 3.5rem;
   --text-6xl: 4.5rem;
 
-  /* Spacing */
+  /* ---- Spacing ---- */
   --space-xs: 0.25rem;
   --space-sm: 0.5rem;
   --space-md: 1rem;
@@ -48,26 +62,26 @@
   --space-4xl: 6rem;
   --space-5xl: 8rem;
 
-  /* Layout */
+  /* ---- Layout ---- */
   --container-max: 1200px;
   --container-wide: 1400px;
   --container-narrow: 800px;
   --navbar-height: 72px;
 
-  /* Border Radius */
+  /* ---- Border Radius ---- */
   --radius-sm: 4px;
   --radius-md: 8px;
   --radius-lg: 12px;
   --radius-xl: 16px;
 
-  /* Transitions */
+  /* ---- Transitions ---- */
   --transition-fast: 150ms ease;
   --transition-base: 250ms ease;
   --transition-slow: 400ms ease;
 
-  /* Shadows */
+  /* ---- Shadows ---- */
   --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
   --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
   --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.5);
+  --shadow-primary: 0 4px 20px rgba(112, 38, 56, 0.2);
 }
-

@@ -129,6 +129,19 @@
   window.addEventListener('popstate', syncFilterWithUrl);
 }
 
+  // ---- Active navigation indicator ----
+  function initActiveNav() {
+    var path = window.location.pathname;
+    var links = document.querySelectorAll('.navbar__link');
+    links.forEach(function (link) {
+      var href = link.getAttribute('href');
+      if (href === path || (href !== '/' && href !== '#' && path.startsWith(href))) {
+        link.classList.add('active');
+        link.setAttribute('aria-current', 'page');
+      }
+    });
+  }
+
 // ---- Initialize ----
 document.addEventListener('DOMContentLoaded', function () {
   initMobileNav();
@@ -136,6 +149,7 @@ document.addEventListener('DOMContentLoaded', function () {
   initRevealOnScroll();
   initTerminalEffect();
   initFilterActiveState();
+  initActiveNav();
 });
 }) ();
 
